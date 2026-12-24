@@ -1,5 +1,13 @@
 # Backbone.Radio
 
+## Legacy package
+
+Backbone.Radio is no longer maintained. For current releases, use [`@mnjs/radio`](https://www.npmjs.com/package/@mnjs/radio), part of [Marionette v5](https://marionettejs.com/).
+
+The familiar channel, event and request/reply patterns remain, but this is not a drop-in package rename. Import `{ Radio }` from `@mnjs/radio`, use `Radio.setDebug()` instead of `Radio.DEBUG`, and use literal names for events and requests. Migrate communicating participants together: the two packages do not share a channel registry. Marionette v4 itself still depends on Backbone.Radio.
+
+The existing releases and documentation below remain available.
+
 [![Travis Build Status](http://img.shields.io/travis/marionettejs/backbone.radio.svg?style=flat)](https://travis-ci.org/marionettejs/backbone.radio)
 [![Coverage](http://img.shields.io/codeclimate/coverage/github/marionettejs/backbone.radio.svg?style=flat)](https://codeclimate.com/github/marionettejs/backbone.radio)
 [![Dependency Status](http://img.shields.io/david/marionettejs/backbone.radio.svg?style=flat)](https://david-dm.org/marionettejs/backbone.radio)
